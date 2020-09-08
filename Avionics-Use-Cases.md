@@ -19,13 +19,21 @@
 
  * Monitor tanks
     * Monitor the pressure, temperature, and level of the tanks to ensure everything is nominal
+    * Check if the system needs to abort
  * Abort
     * Unsafe Conditions Abort
         * Launch conditions are not optimal, cancel the planned launch
+        * Vent Fuel?
+        * Disarm
     * Over angle abort
         * Rocket is angled over too much, hard abort
+        * Shutdown Engine
+        * switch to coast state
     * Pressure Temperature Abort
         * Fuel, pressure, temperature values are out of line, hard abort 
+        * Shutodown Engine if on
+        * Vent Tanks
+        * switch to coast state
  * Deploy Parachutes
     * Drogue
         * Fire drogue chute
@@ -37,6 +45,10 @@
     * Request Fuel pressures
     * Request Sensor Data
  * Launch
- * Open Valves
+    * Turn on engine
+    * switch to powered state
+ * Command Valves
+    * Move valves to specified position
+
 
 ## Use Case Diagram
