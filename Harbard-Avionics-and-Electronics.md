@@ -1,0 +1,1 @@
+Harbard is a bi-propellant pressure fed liquid rocket. Avionics and Electronics is a sub-team under Harvard and Cerberus that is tasks with making the avionics to ensure the rocket is safe and functions properly and to create all electronics on the tower to load the propellant and provide necessary ground support
